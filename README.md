@@ -132,7 +132,7 @@ You can also run the project with the Live Server extension in Visual Studio Cod
 
 # Academic Context
 
-This project was created as a university JavaScript assignment and focuses on interactive front-end logic and visual feedback.
+This project was created as a university JavaScript assignment and focuses on interactive front-end logic and visual feedback..
 
 ---
 
